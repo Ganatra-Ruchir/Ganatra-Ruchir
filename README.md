@@ -1,5 +1,9 @@
 # Ruchir Ganatra
 
+[**Official portfolio — Ruchir Ganatra**](https://ruchirganatra-github-io.vercel.app/)
+
+[![Portrait of Ruchir Ganatra](https://ruchirganatra-github-io.vercel.app/ruchir-ganatra.png)](https://ruchirganatra-github-io.vercel.app/)
+
 **Data & Digital Systems Analyst at Elixir Foundation**  
 Data Analytics • AI/ML • QA/QC • Automation Engineering • Software Development
 
@@ -18,4 +22,4 @@ Pursuing a B.Tech in Information Technology after completing a Diploma in IT. In
 
 Open to selected remote freelance and contract work in data analysis, dashboards, automation, QA/QC, and Python/SQL development.
 
-[Portfolio](https://ruchirganatra-github-io.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ruchir-ganatra-61a2a2358/) · [Medium](https://ruchirganatra.medium.com/)
+[LinkedIn](https://www.linkedin.com/in/ruchir-ganatra-61a2a2358/) · [Medium](https://ruchirganatra.medium.com/)
