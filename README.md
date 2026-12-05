@@ -1,8 +1,8 @@
 # Ruchir Ganatra
 
-[**Official portfolio — Ruchir Ganatra**](https://ruchirganatra-github-io.vercel.app/)
+[**Official portfolio — Ruchir Ganatra**](https://ruchir-ganatra.vercel.app/)
 
-[![Portrait of Ruchir Ganatra](https://ruchirganatra-github-io.vercel.app/ruchir-ganatra.png)](https://ruchirganatra-github-io.vercel.app/)
+[![Portrait of Ruchir Ganatra](https://ruchirganatra-github-io.vercel.app/ruchir-ganatra.png)](https://ruchir-ganatra.vercel.app/)
 
 **Data & Digital Systems Analyst at Elixir Foundation**  
 Data Analytics • AI/ML • QA/QC • Automation Engineering • Software Development
