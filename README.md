@@ -4,7 +4,7 @@
 
 I work with field teams to check programme records and automate reporting. One question shapes a lot of my work. If one learner joins three courses, how many people did we reach? I keep enrolments and unique learners separate so teams can answer both questions.
 
-[**Portfolio**](https://ruchir-ganatra.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ruchir-ganatra-61a2a2358/) · [Medium](https://ruchirganatra.medium.com/)
+[**Portfolio**](https://ruchir-ganatra.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ruchir-ganatra-61a2a2358/) · [Medium](https://ruchirganatra.medium.com/) · [Instagram](https://www.instagram.com/ruchir_ganatra/)
 
 ## Selected analyses
 
