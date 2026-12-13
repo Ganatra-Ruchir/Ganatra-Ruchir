@@ -4,20 +4,20 @@
 
 **One learner joins three courses. How many people did we reach?**
 
-I report one learner and three enrolments. At Elixir Foundation, I work with field teams to check missing IDs, reconcile totals and automate programme reports. That keeps the distinction visible when teams review progress.
+One person, three enrolments. At Elixir Foundation, I check learner IDs with field teams so we count each person once. I also build tools that prepare reports automatically.
 
 [**Portfolio**](https://ruchir-ganatra.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ruchir-ganatra-61a2a2358/) · [Medium](https://ruchirganatra.medium.com/) · [Instagram](https://www.instagram.com/ruchir_ganatra/)
 
 ## Three questions from my work
 
-**[Did October get cleaner?](https://delhi-aqi-analysis-2021-2024.vercel.app/)**  
-Delhi’s mean October AQI fell by 57 points from 2025 to 2026. Matching months helps account for seasonality. One month alone can’t establish a year-round trend.
+**[Was Delhi’s air cleaner in October 2026?](https://delhi-aqi-analysis-2021-2024.vercel.app/)**  
+Delhi’s average air quality index (AQI) fell 57 points, from 223 in October 2025 to 166 in October 2026. A lower score means cleaner air. We need more months to judge the whole year.
 
 **[What does the national average hide?](https://india-education-gap-analysis.vercel.app/)**  
 India’s 2025 literacy rate was 81.1%. The gap between male and female literacy rates was 12.6 percentage points. Compare states to see where that gap is wider.
 
-**[What slipped past the model?](https://github.com/Ganatra-Ruchir/Backstop-1.0.0-/blob/main/docs/MODEL_CARD.md)**  
-The model caught 65 fraud cases and raised one false alarm on held-out data. Before lowering the threshold, I’d compare the cost of missed fraud with the extra alerts a team could review.
+**[How many fraud cases did the model miss?](https://github.com/Ganatra-Ruchir/Backstop-1.0.0-/blob/main/docs/MODEL_CARD.md)**  
+I tested the model on 97 fraud cases it had never seen. It caught 65 and missed 32. It also raised one false alarm. Could the team handle more alerts to catch more fraud?
 
 ## Dashboard and app previews
 
@@ -31,7 +31,7 @@ Compare literacy, gender gaps and school outcomes across 36 states and union ter
 
 [![Delhi air quality interface](previews/delhi-aqi-analysis-2021-2024.webp)](https://delhi-aqi-analysis-2021-2024.vercel.app/)
 
-Compare matching periods through November 2026 and explore the monthly AQI heatmap. [Source](https://github.com/Ganatra-Ruchir/delhi-aqi-analysis-2021-2024)
+Compare the same months across years and see air quality data through November 2026. [Source](https://github.com/Ganatra-Ruchir/delhi-aqi-analysis-2021-2024)
 
 ### [Global GDP](https://github.com/Ganatra-Ruchir/global-gdp-dashboard)
 
