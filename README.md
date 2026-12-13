@@ -2,11 +2,24 @@
 
 **Data & Digital Systems Analyst at Elixir Foundation** · Ahmedabad, India
 
-I work with field teams to check programme records and automate reporting. One question shapes a lot of my work. If one learner joins three courses, how many people did we reach? I keep enrolments and unique learners separate so teams can answer both questions.
+**One learner joins three courses. How many people did we reach?**
+
+I report one learner and three enrolments. At Elixir Foundation, I work with field teams to check missing IDs, reconcile totals and automate programme reports. That keeps the distinction visible when teams review progress.
 
 [**Portfolio**](https://ruchir-ganatra.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ruchir-ganatra-61a2a2358/) · [Medium](https://ruchirganatra.medium.com/) · [Instagram](https://www.instagram.com/ruchir_ganatra/)
 
-## Project previews
+## Three questions from my work
+
+**[Did October get cleaner?](https://delhi-aqi-analysis-2021-2024.vercel.app/)**  
+Delhi’s mean October AQI fell by 57 points from 2025 to 2026. Matching months helps account for seasonality. One month alone can’t establish a year-round trend.
+
+**[What does the national average hide?](https://india-education-gap-analysis.vercel.app/)**  
+India’s 2025 literacy rate was 81.1%. The gap between male and female literacy rates was 12.6 percentage points. Compare states to see where that gap is wider.
+
+**[What slipped past the model?](https://github.com/Ganatra-Ruchir/Backstop-1.0.0-/blob/main/docs/MODEL_CARD.md)**  
+The model caught 65 fraud cases and raised one false alarm on held-out data. Before lowering the threshold, I’d compare the cost of missed fraud with the extra alerts a team could review.
+
+## Dashboard and app previews
 
 ### [India Education Atlas](https://india-education-gap-analysis.vercel.app/)
 
@@ -24,19 +37,19 @@ Compare matching periods through November 2026 and explore the monthly AQI heatm
 
 [![Global GDP interface](previews/global-gdp-dashboard.webp)](https://github.com/Ganatra-Ruchir/global-gdp-dashboard)
 
-Explore the 2025 economic comparison and compare countries by GDP. [Source](https://github.com/Ganatra-Ruchir/global-gdp-dashboard)
+How do rankings change when you switch from total GDP to GDP per person? [Source](https://github.com/Ganatra-Ruchir/global-gdp-dashboard)
 
 ### [DocuSense AI](https://docusense-ai-xi.vercel.app/)
 
 [![DocuSense AI interface](previews/docusense-ai.webp)](https://docusense-ai-xi.vercel.app/)
 
-Organise documents, ask questions and review the evidence behind each answer. [Source](https://github.com/Ganatra-Ruchir/docusense-ai)
+Can you question a document without uploading it? Search locally and check each answer against the source text. [Source](https://github.com/Ganatra-Ruchir/docusense-ai)
 
 ### [SkyRecon](https://github.com/Ganatra-Ruchir/skyrecon)
 
 [![SkyRecon interface](previews/skyrecon.webp)](https://github.com/Ganatra-Ruchir/skyrecon)
 
-Explore the assessment workspace with a built-in example. [Source](https://github.com/Ganatra-Ruchir/skyrecon)
+Which alerts deserve a closer look? Explore the assessment workspace with a built-in example. [Source](https://github.com/Ganatra-Ruchir/skyrecon)
 
 ### [Backstop · Fraud detection](https://github.com/Ganatra-Ruchir/Backstop-1.0.0-)
 
@@ -46,4 +59,4 @@ Average precision fell from 0.847 to 0.798 when I tested on later transactions. 
 
 I use Python, SQL, Excel and Power BI for analysis, and Flask and React for web applications. I’m pursuing a B.Tech in Information Technology after completing a Diploma in IT.
 
-Open to remote freelance and contract work in reporting, data quality, dashboards and automation.
+I’m available for remote freelance and contract work in data quality, dashboards and automation. [Tell me about a reporting problem](https://ruchir-ganatra.vercel.app/#contact).
