@@ -1,25 +1,37 @@
-# Ruchir Ganatra
+[![Ruchir Ganatra, Data Analyst · Backstop detected 65 of 97 fraud cases and missed 32 on held-out data](analyst-overview.svg)](https://ruchir-ganatra.vercel.app/)
 
-[**Official portfolio — Ruchir Ganatra**](https://ruchir-ganatra.vercel.app/)
+**Data & Digital Systems Analyst at Elixir Foundation** · Ahmedabad, India
 
-[![Portrait of Ruchir Ganatra](https://ruchir-ganatra.vercel.app/ruchir-ganatra.png)](https://ruchir-ganatra.vercel.app/)
+I work with field teams to check programme records and automate reporting. One question shapes a lot of my work. If one learner joins three courses, how many people did we reach? I keep enrolments and unique learners separate so teams can answer both questions.
 
-**Data & Digital Systems Analyst at Elixir Foundation**  
-Data Analytics • AI/ML • QA/QC • Automation Engineering • Software Development
+[**Portfolio**](https://ruchir-ganatra.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ruchir-ganatra-61a2a2358/) · [Medium](https://ruchirganatra.medium.com/)
 
-I build reliable analytics and practical digital systems in Ahmedabad, India. My work connects data validation, KPI reporting, dashboards, automated workflows, and software development.
+## Selected analyses
 
-## What I work with
-Python, SQL, Excel, Power BI, React, Flask, and web technologies.
+| [Education in India](https://india-education-gap-analysis.vercel.app/) | [Backstop fraud detection](https://github.com/Ganatra-Ruchir/Backstop-1.0.0-) |
+| --- | --- |
+| ![State literacy rates plotted against gender gaps](https://raw.githubusercontent.com/Ganatra-Ruchir/india-education-gap-analysis/main/outputs/03_literacy_vs_gender_gap.png) | ![Average precision across three validation methods](https://raw.githubusercontent.com/Ganatra-Ruchir/Backstop-1.0.0-/main/docs/figures/leakage.png) |
+| Higher literacy was associated with smaller gender gaps (r ≈ −0.74). I excluded missing figures for Telangana. [Analysis](https://github.com/Ganatra-Ruchir/india-education-gap-analysis) | Average precision fell from 0.847 to 0.798 when I tested on later transactions. The selected threshold produced one false alarm. [Model card](https://github.com/Ganatra-Ruchir/Backstop-1.0.0-/blob/main/docs/MODEL_CARD.md) |
 
-## Selected projects
-- [Backstop](https://github.com/Ganatra-Ruchir/Backstop-1.0.0-): Explainable fraud detection; 0.798 average precision and 65 of 97 fraud cases detected with one false alarm on held-out test data.
-- [SkyRecon](https://github.com/Ganatra-Ruchir/skyrecon): Cybersecurity threat intelligence with IOC analysis, anomaly detection, and explainable alerts.
-- [DocuSense AI](https://github.com/Ganatra-Ruchir/docusense-ai): Client-side document intelligence with semantic retrieval and extractive question answering.
+### [Delhi air quality · 2021–2024](https://delhi-aqi-analysis-2021-2024.vercel.app/)
 
-## Background and interests
-Pursuing a B.Tech in Information Technology after completing a Diploma in IT. Interested in trustworthy AI, predictive healthcare research, data engineering, and practical software development.
+How much does the comparison period matter? Explore 1,461 daily records, compare the same months across years and export the underlying observations. [Source and data limitations](https://github.com/Ganatra-Ruchir/delhi-aqi-analysis-2021-2024)
 
-Open to selected remote freelance and contract work in data analysis, dashboards, automation, QA/QC, and Python/SQL development.
+### More projects
 
-[LinkedIn](https://www.linkedin.com/in/ruchir-ganatra-61a2a2358/) · [Medium](https://ruchirganatra.medium.com/)
+- [Global GDP](https://github.com/Ganatra-Ruchir/global-gdp-dashboard) — Explore how growth assumptions change a 2023 baseline.
+- [DocuSense AI](https://github.com/Ganatra-Ruchir/docusense-ai) — Search documents and extract answers in the browser.
+- [SkyRecon](https://github.com/Ganatra-Ruchir/skyrecon) — Review alerts and anomalies in a single dashboard.
+
+<details>
+<summary>Preview the SkyRecon dashboard</summary>
+
+![SkyRecon dashboard overview](https://raw.githubusercontent.com/Ganatra-Ruchir/skyrecon/main/docs/screenshots/overview.png)
+
+</details>
+
+## Tools and availability
+
+I use Python, SQL, Excel and Power BI for analysis, and Flask and React for web applications. I’m pursuing a B.Tech in Information Technology after completing a Diploma in IT.
+
+Open to remote freelance and contract work in reporting, data quality, dashboards and automation.
