@@ -59,4 +59,4 @@ Average precision fell from 0.847 to 0.798 when I tested on later transactions. 
 
 I use Python, SQL, Excel and Power BI for analysis, and Flask and React for web applications. I’m pursuing a B.Tech in Information Technology after completing a Diploma in IT.
 
-I’m available for remote freelance and contract work in data quality, dashboards and automation. [Tell me about a reporting problem](https://ruchir-ganatra.vercel.app/#contact).
+I take on remote projects. I can check your data, build dashboards and automate reports. [Tell me about a reporting problem](https://ruchir-ganatra.vercel.app/#contact).
